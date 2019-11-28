@@ -3,9 +3,9 @@ DeZeroは、すべてのコードがPythonで実装されています。その�
 
 ### Pythonista
 
-iPhoneのアプリに、[Pythonista](https://apps.apple.com/jp/app/pythonista-3/id1085978097)があります。このPythonistaを使うと、iPhoone上でPythonを動かすことができます。
+iPhoneのアプリに、[Pythonista](https://apps.apple.com/jp/app/pythonista-3/id1085978097)があります。このPythonistaというアプリを使うと、iPhoone上でPythonを動かすことができます。
 
-また、`Stash` をインストールすることで、`pip`コマンドが使えるようになります。
+なお、Pythonistaで`pip`コマンドを使うには、`Stash` をインストールすることができます。詳しくは、下記を参考にしてください。
 
 参考：https://qiita.com/maboy/items/cef5dee13d5b2e9ac843
 
