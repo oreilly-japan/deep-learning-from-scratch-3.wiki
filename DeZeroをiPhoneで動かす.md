@@ -17,7 +17,7 @@ Pythonista で`Stash`をインストールしたら、次のコマンドでDeZer
 pip install dezero
 ```
 
-これで、iPhone上で——iPhoneのCPUを使って——DeZeroを使うことができます。
+これで、iPhone上で——iPhoneのCPUを使って——DeZeroを実行することができます。
 
 下の画像は、本書の[steps/step24.py](https://github.com/oreilly-japan/deep-learning-from-scratch-3/blob/master/steps/step24.py)を実行した様子です。正しく実行できていることが確認できます。
 
