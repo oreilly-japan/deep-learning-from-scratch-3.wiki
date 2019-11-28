@@ -1,4 +1,4 @@
-DeZeroは、すべてのコードがPythonで実装されています。そのため、DeZeroをスマートフォン上でも動かすことができます。
+DeZeroは、すべてのコードがPythonで実装されています。そのため、DeZeroをスマートフォン上でも（スマートフォンのCPUを使って）動かすこともできます。
 ここでは、iPhone（もしくはiPad）でDeZeroを動かす方法を説明します。
 
 ### Pythonista
