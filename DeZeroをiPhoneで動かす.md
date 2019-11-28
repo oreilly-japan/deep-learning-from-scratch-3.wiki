@@ -9,7 +9,7 @@ iPhoneのアプリに、[Pythonista](https://apps.apple.com/jp/app/pythonista-3/
 
 参考：https://qiita.com/maboy/items/cef5dee13d5b2e9ac843
 
-### DeZero
+### DeZeroのインストール
 
 Pythonista で`Stash`をインストールしたら、次のコマンドでDeZeroをインストールします。
 
