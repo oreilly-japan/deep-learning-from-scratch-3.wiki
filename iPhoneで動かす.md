@@ -1,13 +1,15 @@
 DeZeroは、すべてのコードがPythonで実装されています。そのため、DeZeroをスマートフォン上でも動かすことができます。
-きます。
 ここでは、iPhone（もしくはiPad）でDeZeroを動かす方法を説明します。
 
-### Pythonistaを
+### Pythonista
 
-iPhoneのアプリに、[Pythonista](https://apps.apple.com/jp/app/pythonista-3/id1085978097)があります。
-Pythonを使うと、iPhoone上でPythonを動かすことができます。また、`Stash` をインストールすることで、`pip`コマンドが使えるようになります。
+iPhoneのアプリに、[Pythonista](https://apps.apple.com/jp/app/pythonista-3/id1085978097)があります。このPythonistaを使うと、iPhoone上でPythonを動かすことができます。
+
+また、`Stash` をインストールすることで、`pip`コマンドが使えるようになります。
 
 参考：https://qiita.com/maboy/items/cef5dee13d5b2e9ac843
+
+### DeZero
 
 Pythonista で`Stash`をインストールしたら、次のコマンドでDeZeroをインストールします。
 
