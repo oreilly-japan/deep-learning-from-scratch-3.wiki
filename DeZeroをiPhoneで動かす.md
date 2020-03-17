@@ -3,7 +3,7 @@ DeZeroは、すべてのコードがPythonで実装されています。その�
 
 ### Pythonista
 
-iPhoneのアプリに、[Pythonista](https://apps.apple.com/jp/app/pythonista-3/id1085978097)があります。このPythonistaというアプリを使うと、iPhoone上でPythonを動かすことができます。
+iPhoneのアプリに、[Pythonista](https://apps.apple.com/jp/app/pythonista-3/id1085978097)があります。このPythonistaというアプリを使うと、iPhone上でPythonを動かすことができます。
 
 なお、Pythonistaで`pip`コマンドを使うには、`Stash` をインストールする必要があります。詳しくは、下記を参考にしてください。
 
