@@ -11,4 +11,7 @@
 |S31 P.226 図31-1 |これまでのVariableクラス（右図）と新しいVariableクラス（左図） |これまでのVariableクラス（左図）と新しいVariableクラス（右図） |
 |S32 P.233 L.18   |後は同様の手順で、Neg、Sub、Div、Powクラスのbackwardメソッドを修正します。 |後は同様の手順で、Sub、Div、Powクラスのbackwardメソッドを修正します。 |
 |S33 P.237 L.10   |$y = x^4 + 2x^2$  |$y = x^4 - 2x^2$  |
+|S50 P.389 L.15   |`train_loader = DataLoader(train, batch_size)` |`train_loader = DataLoader(train_set, batch_size)` |
+|S50 P.389 L.16   |`test_loader = DataLoader(test, batch_size, shuffle=False)` |`test_loader = DataLoader(test_set, batch_size, shuffle=False)` |
+|S50 P.392 L.18   |`for x, t in test_loader:  # ④訓練用のミニバッチデータ` |`for x, t in test_loader:  # ④テスト用のミニバッチデータ` |
 |おわりに P.516   |※一部の査読者の方の名前が謝辞に掲載されていませんでした。お詫びして訂正いたします。 |[owarini-0422.pdf](https://github.com/oreilly-japan/deep-learning-from-scratch-3/files/4513927/owarini-0422.pdf) |
