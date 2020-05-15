@@ -8,7 +8,7 @@
 
 |頁               |誤  |正  |
 |:--              |:-- |:-- |
-|S31 P.226 図31-1 |これまでのVariableクラス（右図）と新しいVariableクラス（左図） |これまでのVariableクラス（左図）と新しいVariableクラス（右図） |
+|S31 P.227 図31-3 |これまでのVariableクラス（右図）と新しいVariableクラス（左図） |これまでのVariableクラス（左図）と新しいVariableクラス（右図） |
 |S32 P.233 L.18   |後は同様の手順で、Neg、Sub、Div、Powクラスのbackwardメソッドを修正します。 |後は同様の手順で、Sub、Div、Powクラスのbackwardメソッドを修正します。 |
 |S33 P.237 L.10   |$y = x^4 + 2x^2$  |$y = x^4 - 2x^2$  |
 |S50 P.389 L.15   |`train_loader = DataLoader(train, batch_size)` |`train_loader = DataLoader(train_set, batch_size)` |
