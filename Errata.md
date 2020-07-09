@@ -20,4 +20,5 @@
 |S50 P.389 L.16   |`test_loader = DataLoader(test, batch_size, shuffle=False)` |`test_loader = DataLoader(test_set, batch_size, shuffle=False)` |
 |S50 P.391 L.28   |`model = MLP((hidden size, 10))` |`model = MLP((hidden size, 3))` |
 |S50 P.392 L.16   |`for x, t in test_loader:  # ④訓練用のミニバッチデータ` |`for x, t in test_loader:  # ④テスト用のミニバッチデータ` |
+|S57 P.462 図57-5   |<img src="https://raw.githubusercontent.com/oreilly-japan/deep-learning-from-scratch-3/images/5-21b.png" height="175"/> |<img src="https://raw.githubusercontent.com/oreilly-japan/deep-learning-from-scratch-3/images/5-21a.png" height="175"/> |
 |おわりに P.516   |※一部の査読者の方の名前が謝辞に掲載されていませんでした。お詫びして訂正いたします。 |[owarini-0422.pdf](https://github.com/oreilly-japan/deep-learning-from-scratch-3/files/4513927/owarini-0422.pdf) |
