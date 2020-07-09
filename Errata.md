@@ -18,5 +18,6 @@
 |S43 P.327 L.19   |ここでは、引数の`x`と`W`が`ndarray`インスタンスの場合にも対応できるようにするため、`as_variable`関数を使用します。 |引数の`x`と`W`は`Variable`インスタンスもしくは`ndarray`インスタンスを想定します。もし`ndarray`インスタンスの場合は、`matmul`関数（正確には`Function`クラスの`__call__`メソッド）の中で`Variable`インスタンスへと変換されます。 |
 |S50 P.389 L.15   |`train_loader = DataLoader(train, batch_size)` |`train_loader = DataLoader(train_set, batch_size)` |
 |S50 P.389 L.16   |`test_loader = DataLoader(test, batch_size, shuffle=False)` |`test_loader = DataLoader(test_set, batch_size, shuffle=False)` |
+|S50 P.391 L.28   |`model = MLP((hidden size, 10))` |`model = MLP((hidden size, 3))` |
 |S50 P.392 L.16   |`for x, t in test_loader:  # ④訓練用のミニバッチデータ` |`for x, t in test_loader:  # ④テスト用のミニバッチデータ` |
 |おわりに P.516   |※一部の査読者の方の名前が謝辞に掲載されていませんでした。お詫びして訂正いたします。 |[owarini-0422.pdf](https://github.com/oreilly-japan/deep-learning-from-scratch-3/files/4513927/owarini-0422.pdf) |
