@@ -14,6 +14,7 @@
 |S33 P.237 L.10   |$y = x^4 + 2x^2$  |$y = x^4 - 2x^2$  |
 |S34 P.244 L.15   |`logs = [y.data.flatten()]`  |`logs = [y.data]`  |
 |S34 P.244 L.17   |`logs.append(x.grad.data.flatten())`  |`logs.append(x.grad.data)`  |
+|S37 P.271 L.19   |`c = variable(np.array([[10, 20, 30], [40, 50, 60]]))`  |`c = Variable(np.array([[10, 20, 30], [40, 50, 60]]))`  |
 |S42 P.323 L.12   |`gy = broadcast_to(gy, diff.shape)` | （削除） |
 |S43 P.327 L.12   |`x, W = as_variable(x), as_variable(W)` | （削除） |
 |S43 P.327 L.19   |ここでは、引数の`x`と`W`が`ndarray`インスタンスの場合にも対応できるようにするため、`as_variable`関数を使用します。 |引数の`x`と`W`は`Variable`インスタンスもしくは`ndarray`インスタンスを想定します。もし`ndarray`インスタンスの場合は、`matmul`関数（正確には`Function`クラスの`__call__`メソッド）の中で`Variable`インスタンスへと変換されます。 |
